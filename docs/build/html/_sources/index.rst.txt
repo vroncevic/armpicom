@@ -207,7 +207,7 @@ More documentation and info at
 📄 Copyright and licence
 -------------------------
 
-Copyright (C) 2021 - 2026 by `vroncevic.github.io/armpicom <https://vroncevic.github.io/armpicom>`_
+Copyright (C) 2021 - 2027 by `vroncevic.github.io/armpicom <https://vroncevic.github.io/armpicom>`_
 
 **armpicom** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,

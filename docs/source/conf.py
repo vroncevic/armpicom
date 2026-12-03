@@ -4,7 +4,7 @@
 Module
     conf.py
 Copyright
-    Copyright (C) 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     armpicom is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -27,7 +27,7 @@ from sys import path
 path.insert(0, abspath('../../'))
 
 project: str = 'armpicom'
-project_copyright: str = '2026, Vladimir Roncevic <elektron.ronca@gmail.com>'
+project_copyright: str = '2027, Vladimir Roncevic <elektron.ronca@gmail.com>'
 author: str = 'Vladimir Roncevic <elektron.ronca@gmail.com>'
 version: str = '2.0.5'
 release: str = 'https://github.com/vroncevic/armpicom/releases'
