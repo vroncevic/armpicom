@@ -32,7 +32,7 @@ from armpicom.infrastructure.cli.setup.keys import CLIBundleKeys
 from armpicom.infrastructure.cli.setup.options import CLIBundleOptions
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/armpicom'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/armpicom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/armpicom/blob/dev/LICENSE'
 __version__ = '2.0.5'
