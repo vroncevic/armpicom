@@ -37,7 +37,7 @@ __author__ = 'Vladimir Roncevic'
 __copyright__ = '(C) 2026, https://vroncevic.github.io/armpicom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/armpicom/blob/dev/LICENSE'
-__version__ = '2.0.4'
+__version__ = '2.0.5'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -82,7 +82,7 @@ class SubProcessor:
         istype(generator, IGeneratorManager, ctx, msg_generator_istype)
 
         self._generator = generator
-        self._logger = generator.get_context().logger
+        self._logger = generator.get_bundle().context_bundle.logger
 
     def run(self, *, params: Mapping[str, object]) -> Mapping[str, object]:
         '''

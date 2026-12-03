@@ -19,7 +19,6 @@ other information that should be provided before the modules are installed.
 - [🚀 Installation](#-installation)
     - [Install using pip](#install-using-pip)
     - [Install using build](#install-using-build)
-    - [Install using py setup](#install-using-py-setup)
     - [Install using docker](#install-using-docker)
 - [📦 Dependencies](#-dependencies)
 - [📁 Tool structure](#-tool-structure)
@@ -43,7 +42,6 @@ Used next development environment
 Currently there are three ways to install package
 * Install process based on using pip mechanism
 * Install process based on build mechanism
-* Install process based on setup.py mechanism
 * Install process based on docker mechanism
 
 ##### Install using pip
@@ -68,31 +66,14 @@ tar xvzf armpicom-x.y.z.tar.gz
 cd armpicom-x.y.z/
 # python3
 wget https://bootstrap.pypa.io/get-pip.py
-python3 get-pip.py 
-python3 -m pip install --upgrade setuptools
-python3 -m pip install --upgrade pip
-python3 -m pip install --upgrade build
+python3 get-pip.py
+python3 -m pip install --upgrade pip setuptools packaging build
 pip3 install -r requirements.txt
 python3 -m build --no-isolation --wheel
 pip3 install ./dist/armpicom-*-py3-none-any.whl
 rm -f get-pip.py
 chmod 755 /usr/local/lib/python3.10/dist-packages/usr/local/bin/armpicom_run.py
 ln -s /usr/local/lib/python3.10/dist-packages/usr/local/bin/armpicom_run.py /usr/local/bin/armpicom_run.py
-```
-
-##### Install using py setup
-
-Navigate to **[release page](https://github.com/vroncevic/armpicom/releases)** download and extract release archive.
-
-To install **armpicom** locate and run setup.py with arguments
-
-```bash
-tar xvzf armpicom-x.y.z.tar.gz
-cd armpicom-x.y.z
-# python3
-pip3 install -r requirements.txt
-python3 setup.py install_lib
-python3 setup.py install_egg_info
 ```
 
 ##### Install using docker
@@ -199,21 +180,21 @@ Tool structure
 | `armpicom/core/service/engine.py` | 27 | 0 | 100%|
 | `armpicom/core/service/iservice.py` | 14 | 0 | 100%|
 | `armpicom/core/service/isubprocessor.py` | 14 | 0 | 100%|
-| `armpicom/engine.py` | 57 | 0 | 100%|
+| `armpicom/engine.py` | 58 | 0 | 100%|
 | `armpicom/infrastructure/__init__.py` | 9 | 0 | 100%|
 | `armpicom/infrastructure/cli/__init__.py` | 9 | 0 | 100%|
-| `armpicom/infrastructure/cli/engine.py` | 39 | 0 | 100%|
+| `armpicom/infrastructure/cli/engine.py` | 41 | 0 | 100%|
 | `armpicom/infrastructure/cli/icli.py` | 14 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/__init__.py` | 9 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/bundle.py` | 22 | 0 | 100%|
-| `armpicom/infrastructure/cli/setup/dep_validator.py` | 36 | 0 | 100%|
+| `armpicom/infrastructure/cli/setup/dep_validator.py` | 37 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/dependencies.py` | 18 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/factory.py` | 35 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/keys.py` | 26 | 0 | 100%|
-| `armpicom/infrastructure/cli/setup/opt_validator.py` | 36 | 0 | 100%|
+| `armpicom/infrastructure/cli/setup/opt_validator.py` | 37 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/options.py` | 15 | 0 | 100%|
 | `armpicom/infrastructure/cli/setup/registry.py` | 24 | 0 | 100%|
-| `armpicom/infrastructure/cli/setup/validator.py` | 43 | 0 | 100%|
+| `armpicom/infrastructure/cli/setup/validator.py` | 44 | 0 | 100%|
 | `armpicom/infrastructure/command/__init__.py` | 9 | 0 | 100%|
 | `armpicom/infrastructure/command/command.py` | 16 | 0 | 100%|
 | `armpicom/infrastructure/command/gen_picom_command_definition.py` | 24 | 0 | 100%|
@@ -223,15 +204,15 @@ Tool structure
 | `armpicom/infrastructure/subprocessor.py` | 55 | 0 | 100%|
 | `armpicom/setup/__init__.py` | 9 | 0 | 100%|
 | `armpicom/setup/bundle.py` | 23 | 0 | 100%|
-| `armpicom/setup/dep_validator.py` | 36 | 0 | 100%|
+| `armpicom/setup/dep_validator.py` | 37 | 0 | 100%|
 | `armpicom/setup/dependencies.py` | 19 | 0 | 100%|
 | `armpicom/setup/factory.py` | 49 | 0 | 100%|
 | `armpicom/setup/keys.py` | 27 | 0 | 100%|
-| `armpicom/setup/opt_validator.py` | 34 | 0 | 100%|
+| `armpicom/setup/opt_validator.py` | 35 | 0 | 100%|
 | `armpicom/setup/options.py` | 12 | 0 | 100%|
 | `armpicom/setup/registry.py` | 32 | 0 | 100%|
-| `armpicom/setup/validator.py` | 48 | 0 | 100%|
-| **Total** | 941 | 0 | 100% |
+| `armpicom/setup/validator.py` | 49 | 0 | 100%|
+| **Total** | 950 | 0 | 100% |
 
 </details>
 

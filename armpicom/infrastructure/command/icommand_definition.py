@@ -24,18 +24,18 @@ from __future__ import annotations
 from typing import Protocol, runtime_checkable
 
 from ats_utilities.option.command.ioption_command import IOptionCommand
-from ats_utilities.option.command.ioption import IOption
+from ats_utilities.option.command.data import OptionData
 
 __author__ = 'Vladimir Roncevic'
 __copyright__ = '(C) 2026, https://vroncevic.github.io/armpicom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/armpicom/blob/dev/LICENSE'
-__version__ = '2.0.4'
+__version__ = '2.0.5'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
 
 
 @runtime_checkable
-class ICommandDefinition(IOptionCommand[IOption], Protocol):
+class ICommandDefinition(IOptionCommand[OptionData], Protocol):
     '''Abstract ICommandDefinition strategy interface.'''

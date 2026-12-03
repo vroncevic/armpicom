@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Generate RPI PICO project configuration/build setup &#8212; armpicom https://github.com/vroncevic/armpicom/releases documentation</title>
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="_static/classic.css?v=514cf933" />
     
     <script src="_static/documentation_options.js?v=bfe01d04"></script>
@@ -85,9 +85,7 @@ other information that should be provided before the tool is installed.</p>
 <span class="c1"># python3</span>
 wget<span class="w"> </span>https://bootstrap.pypa.io/get-pip.py
 python3<span class="w"> </span>get-pip.py
-python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>setuptools
-python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>pip
-python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>build
+python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>pip<span class="w"> </span>setuptools<span class="w"> </span>packaging<span class="w"> </span>build
 pip3<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
 python3<span class="w"> </span>-m<span class="w"> </span>build<span class="w"> </span>--no-isolation<span class="w"> </span>--wheel
 pip3<span class="w"> </span>install<span class="w"> </span>./dist/armpicom-*-py3-none-any.whl
@@ -243,7 +241,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-even"><td><p>armpicom/engine.py</p></td>
-<td><p>57</p></td>
+<td><p>58</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -258,7 +256,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-odd"><td><p>armpicom/infrastructure/cli/engine.py</p></td>
-<td><p>39</p></td>
+<td><p>41</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -278,7 +276,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-odd"><td><p>armpicom/infrastructure/cli/setup/dep_validator.py</p></td>
-<td><p>36</p></td>
+<td><p>37</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -298,7 +296,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-odd"><td><p>armpicom/infrastructure/cli/setup/opt_validator.py</p></td>
-<td><p>36</p></td>
+<td><p>37</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -313,7 +311,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-even"><td><p>armpicom/infrastructure/cli/setup/validator.py</p></td>
-<td><p>43</p></td>
+<td><p>44</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -363,7 +361,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-even"><td><p>armpicom/setup/dep_validator.py</p></td>
-<td><p>36</p></td>
+<td><p>37</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -383,7 +381,7 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-even"><td><p>armpicom/setup/opt_validator.py</p></td>
-<td><p>34</p></td>
+<td><p>35</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
@@ -398,12 +396,12 @@ pip3<span class="w"> </span>install<span class="w"> </span>armpicom
 <td><p>100%</p></td>
 </tr>
 <tr class="row-odd"><td><p>armpicom/setup/validator.py</p></td>
-<td><p>48</p></td>
+<td><p>49</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>
 <tr class="row-even"><td><p>Total</p></td>
-<td><p>941</p></td>
+<td><p>950</p></td>
 <td><p>0</p></td>
 <td><p>100%</p></td>
 </tr>

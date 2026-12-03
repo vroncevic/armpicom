@@ -27,7 +27,8 @@ from sys import stdout
 
 from ats_utilities.base.engine import Base
 from ats_utilities.logger.ilogger import ILogger
-from ats_utilities.exceptions import ATSValueError, ATSTypeError
+from ats_utilities.exceptions.ats_value_error import ATSValueError
+from ats_utilities.exceptions.ats_type_error import ATSTypeError
 
 from armpicom.setup.bundle import ARMPicomBundle
 from armpicom.setup.validator import ARMPicomBundleValidator
@@ -37,7 +38,7 @@ __author__ = 'Vladimir Roncevic'
 __copyright__ = '(C) 2026, https://vroncevic.github.io/armpicom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/armpicom/blob/dev/LICENSE'
-__version__ = '2.0.4'
+__version__ = '2.0.5'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -94,7 +95,7 @@ class ARMPicom(Base):
             )
 
             # Setting up logger for tool engine
-            self._logger = self.get_context().logger
+            self._logger = self.get_bundle().context_bundle.logger
             self._logger.write_log(INFO, '✅ armpicom: engine initialized successfully!')
 
         except (ATSValueError, ATSTypeError) as exc:
@@ -127,13 +128,13 @@ class ARMPicom(Base):
                 self._logger.write_log(INFO, '✅ armpicom: exiting successfully!')
                 return True
 
-            self._logger.write_log(ERROR, '❌ armpicom: engine not initialized!')
+            stdout.write('❌ armpicom: engine not initialized!\n')
             return False
 
         except (ATSValueError, ATSTypeError) as exc:
-            self._logger.write_log(ERROR, f'❌ armpicom: {exc}!')
+            stdout.write(f'❌ armpicom: {exc}!\n')
             return False
 
         except Exception as exc:
-            self._logger.write_log(ERROR, f'❌ armpicom unexpected exception: {exc}!')
+            stdout.write(f'❌ armpicom unexpected exception: {exc}!\n')
             return False
