@@ -38,16 +38,13 @@ RUN DEBIAN_FRONTEND=noninteractive \
 
 RUN wget https://bootstrap.pypa.io/get-pip.py
 RUN python3 get-pip.py
-RUN python3 -m pip install --upgrade setuptools
-RUN python3 -m pip install --upgrade pip
-RUN python3 -m pip install --upgrade build
+RUN python3 -m pip install --upgrade pip setuptools packaging build
 RUN rm -f get-pip.py
 COPY requirements.txt /
 RUN pip3 install -r requirements.txt
 RUN rm -f requirements.txt
 RUN mkdir /armpicom/
 COPY armpicom /armpicom/
-COPY setup.py /
 COPY README.md /
 COPY LICENSE /
 COPY MANIFEST.in /
@@ -57,7 +54,6 @@ COPY tests /tests/
 RUN python3 -m build --no-isolation --wheel
 RUN pip3 install ./dist/armpicom-*-py3-none-any.whl
 RUN rm -rf /armpicom*
-RUN rm -f setup.py
 RUN rm -f README.md
 RUN rm -f LICENSE
 RUN rm -f MANIFEST.in

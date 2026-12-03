@@ -24,7 +24,9 @@ from __future__ import annotations
 from collections.abc import Mapping
 
 from ats_utilities.option.imanager import IOptionManager
-from ats_utilities.exceptions import ATSRuntimeError, ATSValueError, ATSTypeError
+from ats_utilities.exceptions.ats_runtime_error import ATSRuntimeError
+from ats_utilities.exceptions.ats_value_error import ATSValueError
+from ats_utilities.exceptions.ats_type_error import ATSTypeError
 from ats_utilities.utils.reflection import to_str
 
 from armpicom.infrastructure.cli.setup.bundle import CLIBundle
@@ -37,7 +39,7 @@ __author__ = 'Vladimir Roncevic'
 __copyright__ = '(C) 2026, https://vroncevic.github.io/armpicom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/armpicom/blob/dev/LICENSE'
-__version__ = '2.0.4'
+__version__ = '2.0.5'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -79,7 +81,7 @@ class CLI:
         self._service = bundle.service
         self._parser = bundle.parser
         self._executors = {pair.definition.name: pair.executor for pair in bundle.commands}
-        self._parser.register_commands([pair.definition for pair in bundle.commands])
+        self._parser.strategy.register_commands([pair.definition for pair in bundle.commands])
 
     def run(self) -> Mapping[str, object]:
         '''
@@ -92,7 +94,7 @@ class CLI:
             :exceptions: None.
         '''
         try:
-            command_name, params = self._parser.parse_command()
+            command_name, params = self._parser.strategy.parse_command()
             executor: ICommandExecutor[ICommandDefinition, object, object, object] | None = self._executors.get(command_name)
 
 
