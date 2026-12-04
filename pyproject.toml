@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "armpicom"
-version = "2.0.5"
+version = "2.0.6"
 description = "Python package for generation of RPI configuration/build"
 readme = { file = "README.md", content-type = "text/markdown" }
 license = "GPL-3.0-or-later"
